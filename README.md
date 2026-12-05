@@ -1,84 +1,114 @@
-# Arthur Emmerich Lamas
+<!-- BANNER -->
+<div align="center">
 
-### `Front-End Developer in Progress`
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=ARTHUR%20EMMERICH&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=FRONT-END%20DEVELOPER&descAlignY=60&descSize=14&animation=fadeIn" />
 
-Estudante de **Informática para Internet na ETEC Praia Grande**, interessado em desenvolvimento web, interfaces modernas e experiências digitais.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=AAAAAA&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Front-End+Developer+in+Progress;Building+Digital+Experiences;Always+Learning+%26+Improving" />
 
-Buscando transformar ideias em soluções funcionais através de código, criatividade e aprendizado contínuo.
+</div>
 
 ---
 
-## About Me
+## ◈ About Me
 
-- 🎓 Técnico em Informática para Internet | ETEC Praia Grande.
+Olá! Sou **Arthur Emmerich Lamas**, estudante de Informática para Internet na **ETEC Praia Grande** e aspirante a Desenvolvedor Front-End.
+
+Tenho interesse em criar interfaces modernas, responsivas e funcionais, sempre buscando evoluir minhas habilidades e transformar ideias em projetos reais.
+
+- 🎓 Técnico em Informática para Internet | ETEC.
 - 💻 Focado em desenvolvimento Front-End.
-- 🌐 Estudando HTML5, CSS3 e JavaScript.
-- 🎨 Interesse em UI/UX Design e interfaces responsivas.
-- 🚀 Sempre desenvolvendo projetos e aprimorando minhas habilidades.
+- 🎨 Interesse em UI/UX Design.
+- 🌐 Estudando HTML, CSS e JavaScript.
+- 🚀 Em constante evolução.
 
 ---
 
-## Tech Stack
+## ◈ Tech Stack
 
-**Languages & Web Technologies**
+<div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=white)
+### Languages & Web Technologies
 
-**Tools & Workflow**
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 
-![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-181818?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### Tools & Development
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+</div>
 
 ---
 
-## Featured Projects
+## ◈ Featured Projects
 
-### π-Tágoras | Institutional Website
+### 01. π-Tágoras | Institutional Website
 
-Projeto interdisciplinar finalista, desenvolvido com foco em experiência do usuário e acessibilidade.
+Projeto interdisciplinar finalista, com foco em acessibilidade e experiência do usuário.
 
 - Desenvolvimento completo do Front-End.
-- Implementação de recursos de acessibilidade.
-- Ajustes de contraste e tamanho de fontes.
-- **Technologies:** HTML5, CSS3 e JavaScript.
+- Sistema de acessibilidade.
+- Ajustes de contraste e fontes.
+- HTML5, CSS3 e JavaScript.
 
-[View Project →](https://arthur3109.github.io/Site-Institucional/)
+[↗ View Repository](https://arthur3109.github.io/Site-Institucional/)
 
-### DevAEL | Personal Portfolio
+### 02. DevAEL | Personal Portfolio
 
-Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades e evolução como desenvolvedor.
+Meu portfólio pessoal, desenvolvido para apresentar meus projetos e minha evolução como desenvolvedor.
 
 - Interface Dark Mode.
 - Design responsivo.
 - Foco em UI/UX Design.
-- **Technologies:** HTML5, CSS3 e JavaScript.
+- HTML5, CSS3 e JavaScript.
 
-[View Project →](https://arthur3109.github.io/My_Portifolio/)
-
----
-
-## Currently Learning
-
-- JavaScript
-- Responsive Web Design
-- UI/UX Design
-- Front-End Development
+[↗ View Portfolio](https://arthur3109.github.io/My_Portifolio/)
 
 ---
 
-## Connect With Me
+## ◈ GitHub Analytics
 
-[![Instagram](https://img.shields.io/badge/Instagram-181818?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/arthur.emmerich01)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=arthur3109&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arthur3109&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA" />
+
+</div>
 
 ---
 
-<p align="center">
-  <sub>Designed & developed by <strong>DevAEL</strong></sub>
-</p>
+## ◈ Contribution Activity
 
-<p align="center">
-  <sub>Building. Learning. Improving.</sub>
-</p>
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arthur3109&bg_color=0D1117&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## ◈ Connect With Me
+
+<div align="center">
+
+<a href="https://instagram.com/arthur.emmerich01">
+<img src="https://img.shields.io/badge/Instagram-181818?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="mailto:arthurlamas09@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-181818?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=footer" width="100%" />
+
+**DEV AEL**
+
+`BUILD. LEARN. IMPROVE.`
+
+</div>

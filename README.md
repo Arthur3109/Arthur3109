@@ -65,28 +65,6 @@ Meu portfólio pessoal, desenvolvido para apresentar meus projetos e minha evolu
 
 ---
 
-## ◈ GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arthur3109&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arthur3109&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA" />
-
-</div>
-
----
-
-## ◈ Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arthur3109&bg_color=0D1117&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
 ## ◈ Connect With Me
 
 <div align="center">

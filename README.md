@@ -35,15 +35,17 @@ Olá! Sou **Arthur Emmerich Lamas**, estudante de Informática para Internet na 
 
 ### 01. π-Tágoras | Institutional Website
 
-Projeto interdisciplinar finalista, desenvolvido com foco em acessibilidade e experiência do usuário. Fui responsável por todo o desenvolvimento do Front-End, incluindo a implementação de recursos de acessibilidade, ajustes de contraste e personalização do tamanho das fontes, utilizando HTML5, CSS3 e JavaScript. Esse projeto me ensinou a trabalhar em equipe com outros alunos.
+Projeto interdisciplinar finalista, desenvolvido com foco em acessibilidade e experiência do usuário. Fui responsável por todo o desenvolvimento do Front-End, incluindo a implementação de recursos de acessibilidade, ajustes de contraste e personalização do tamanho das fontes, utilizando HTML5, CSS3 e JavaScript. Esse projeto me ensinou a trabalhar em equipe com outros alunos, e foi desenvolvido no meu primeiro ano do curso.
 
-[↗ View Repository](https://arthur3109.github.io/Site-Institucional/)
+[↗ View Site](https://arthur3109.github.io/Site-Institucional/)
+[↗ View Repository](https://github.com/Arthur3109/Site-Institucional)
 
 ### 02. EduConnect | Plataforma Educacional
 
-O **EduConnect** é uma plataforma educacional desenvolvida com o objetivo de facilitar a organização e o acesso a recursos relacionados ao ambiente escolar. O projeto conta com interfaces dedicadas a diferentes perfis de usuários, como alunos, professores e secretaria, proporcionando uma experiência de navegação organizada e intuitiva. Durante o desenvolvimento, foram aplicados conceitos de estruturação de sistemas, interatividade e persistência de dados utilizando HTML5, CSS3, JavaScript e LocalStorage, além de práticas de organização e integração entre diferentes módulos da aplicação.
+O **EduConnect** é uma plataforma educacional desenvolvida com o objetivo de facilitar a organização e o acesso a recursos relacionados ao ambiente escolar. O projeto conta com interfaces dedicadas a diferentes perfis de usuários, como alunos, professores e secretaria, proporcionando uma experiência de navegação organizada e intuitiva. Durante o desenvolvimento, foram aplicados conceitos de estruturação de sistemas, interatividade e persistência de dados utilizando HTML5, CSS3, JavaScript e LocalStorage, além de práticas de organização e integração entre diferentes módulos da aplicação. Fui responsável por criar todo o Front-End e foi desenvolvido no meu segundo ano do curso.
 
-[↗ View Portfolio](https://arthur3109.github.io/EduConnectSite/FrontEnd/)
+[↗ View Site](https://arthur3109.github.io/EduConnectSite/FrontEnd/)
+[↗ View Repository](https://github.com/Arthur3109/EduConnectSite)
 
 ---
 
@@ -52,6 +54,7 @@ O **EduConnect** é uma plataforma educacional desenvolvida com o objetivo de fa
 Meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades e evolução como desenvolvedor. O projeto conta com uma interface em Dark Mode, design responsivo e atenção especial aos princípios de UI/UX Design, proporcionando uma experiência de navegação moderna e intuitiva. Desenvolvido utilizando HTML5, CSS3 e JavaScript.
 
 [↗ View Portfolio](https://arthur3109.github.io/My_Portifolio/)
+[↗ View Repository](https://github.com/Arthur3109/My_Portifolio)
 
 ---
 

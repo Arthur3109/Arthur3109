@@ -11,15 +11,7 @@
 
 ## ◈ About Me
 
-Olá! Sou **Arthur Emmerich Lamas**, estudante de Informática para Internet na **ETEC Praia Grande** e aspirante a Desenvolvedor Front-End.
-
-Tenho interesse em criar interfaces modernas, responsivas e funcionais, sempre buscando evoluir minhas habilidades e transformar ideias em projetos reais.
-
-- 🎓 Técnico em Informática para Internet | ETEC.
-- 💻 Focado em desenvolvimento Front-End.
-- 🎨 Interesse em UI/UX Design.
-- 🌐 Estudando HTML, CSS e JavaScript.
-- 🚀 Em constante evolução.
+Olá! Sou **Arthur Emmerich Lamas**, estudante de Informática para Internet na **ETEC Praia Grande** e aspirante a Desenvolvedor Front-End. Tenho interesse em criar interfaces modernas, responsivas e funcionais, explorando conceitos de UI/UX Design e aprimorando continuamente minhas habilidades em HTML, CSS e JavaScript. Estou sempre em busca de novos conhecimentos e oportunidades para transformar ideias em projetos reais, evoluindo constantemente como desenvolvedor.
 
 ---
 
@@ -43,23 +35,21 @@ Tenho interesse em criar interfaces modernas, responsivas e funcionais, sempre b
 
 ### 01. π-Tágoras | Institutional Website
 
-Projeto interdisciplinar finalista, com foco em acessibilidade e experiência do usuário.
-
-- Desenvolvimento completo do Front-End.
-- Sistema de acessibilidade.
-- Ajustes de contraste e fontes.
-- HTML5, CSS3 e JavaScript.
+Projeto interdisciplinar finalista, desenvolvido com foco em acessibilidade e experiência do usuário. Fui responsável por todo o desenvolvimento do Front-End, incluindo a implementação de recursos de acessibilidade, ajustes de contraste e personalização do tamanho das fontes, utilizando HTML5, CSS3 e JavaScript. Esse projeto me ensinou a trabalhar em equipe com outros alunos.
 
 [↗ View Repository](https://arthur3109.github.io/Site-Institucional/)
 
-### 02. DevAEL | Personal Portfolio
+### 02. EduConnect | Plataforma Educacional
 
-Meu portfólio pessoal, desenvolvido para apresentar meus projetos e minha evolução como desenvolvedor.
+O **EduConnect** é uma plataforma educacional desenvolvida com o objetivo de facilitar a organização e o acesso a recursos relacionados ao ambiente escolar. O projeto conta com interfaces dedicadas a diferentes perfis de usuários, como alunos, professores e secretaria, proporcionando uma experiência de navegação organizada e intuitiva. Durante o desenvolvimento, foram aplicados conceitos de estruturação de sistemas, interatividade e persistência de dados utilizando HTML5, CSS3, JavaScript e LocalStorage, além de práticas de organização e integração entre diferentes módulos da aplicação.
 
-- Interface Dark Mode.
-- Design responsivo.
-- Foco em UI/UX Design.
-- HTML5, CSS3 e JavaScript.
+[↗ View Portfolio](https://arthur3109.github.io/EduConnectSite/FrontEnd/)
+
+---
+
+### 03. DevAEL | Personal Portfolio
+
+Meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades e evolução como desenvolvedor. O projeto conta com uma interface em Dark Mode, design responsivo e atenção especial aos princípios de UI/UX Design, proporcionando uma experiência de navegação moderna e intuitiva. Desenvolvido utilizando HTML5, CSS3 e JavaScript.
 
 [↗ View Portfolio](https://arthur3109.github.io/My_Portifolio/)
 
